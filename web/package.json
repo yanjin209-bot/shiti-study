@@ -1,0 +1,20 @@
+{
+  "name": "shiti-study",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "esbuild": "~0.25.12",
+    "katex": "~0.16.47",
+    "lucide-react": "0.468.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

@@ -1,0 +1,14 @@
+.fileViewer{margin:auto;position:fixed;width:min(94vw,1000px);height:88vh;height:88dvh;max-width:96vw;max-height:94vh;border:1px solid #495466;border-radius:18px;padding:0;background:#142032;color:white}
+.fileViewer::backdrop{background:#020c19c9}
+.fileViewer header{height:62px;display:flex;align-items:center;justify-content:space-evenly;background:#202f47}
+.fileViewer button{background:#344861;color:#fff;padding:7px 13px;border-radius:10px}
+.fileViewer section{height:calc(100% - 62px);overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;padding:12px}
+.fileViewer img{width:100%;height:auto}
+@media(max-width:760px){
+ input,textarea,select{font-size:16px!important}
+ .dialog{min-width:0;max-height:90vh;max-height:90dvh}
+ .modalBackdrop{grid-template-columns:minmax(0,1fr)}
+ .preview{max-height:40vh}
+ .dialog .actions{flex-wrap:wrap}
+ button{touch-action:manipulation}
+}

@@ -1,0 +1,111 @@
+.km-panel {
+  container: mapbox / inline-size;
+  background-color: rgba(14, 25, 42, 0.64);
+  padding: 20px;
+}
+.km-bar {
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--line);
+}
+.km-help {
+  margin: 15px 0 6px;
+}
+.km-help small {
+  color: #cdd9e8;
+}
+.km-help svg {
+  vertical-align: middle;
+  color: #6ee7b7;
+  margin-right: 4px;
+}
+.km-search {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 10px;
+  background: #101d30;
+  max-width: 100%;
+}
+.km-search input {
+  width: 150px;
+  max-width: 100%;
+  padding: 8px 0;
+  background: transparent;
+  border: none;
+  font-size: 13px;
+}
+.km-search input::placeholder {
+  color: #b1c1d6;
+}
+.km-bar .ghost {
+  height: 37px;
+  padding: 0 12px;
+}
+.km-guide p {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: 14px;
+  margin: 7px 0;
+  line-height: 1.8;
+}
+.km-guide b,
+.km-detail summary {
+  color: var(--green);
+}
+.km-guide .katex .base,
+.km-detail .katex .base {
+  vertical-align: middle;
+}
+.km-notes {
+  margin: 25px 0 12px;
+}
+.km-notes h2,
+.km-notes .km-guide b {
+  color: var(--tone);
+}
+.km-notes > p {
+  margin: 6px 0;
+  color: #d2deec;
+}
+.km-notes article {
+  background: #12203899;
+  margin: 12px 0;
+  border-left: 3px solid var(--tone);
+  padding: 14px 18px;
+  border-radius: 8px;
+}
+.km-notes article button {
+  font-size: 16px;
+  white-space: normal;
+}
+.km-notes article button span {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  color: var(--tone);
+  white-space: nowrap;
+}
+.km-detail .record {
+  min-width: 0;
+}
+.km-detail .record a {
+  margin-right: 12px;
+}
+@media (max-width: 760px) {
+  .km-panel {
+    padding: 13px;
+  }
+  .km-detail .ghost {
+    white-space: normal;
+    padding-inline: 10px;
+  }
+  .km-panel .segments button {
+    padding-inline: 9px;
+  }
+  .km-bar .segments {
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+}

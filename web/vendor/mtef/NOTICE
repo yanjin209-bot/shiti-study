@@ -1,0 +1,13 @@
+mtef-py
+Copyright (c) 2026 your-name
+
+This product includes adaptations based on:
+
+mtef-go
+Copyright (c) 2019-2020 Zhe Xiao (zhexiao)
+Licensed under Apache License 2.0
+https://github.com/zhexiao/mtef-go
+
+Source https://github.com/zhengdongjunjun/MTEF-py-FIX
+Revision 08818cf79ee10df67cc804d486c1fd9d772e189d
+Local modifications in mtef.py handle combined embellishments and vector arrows.

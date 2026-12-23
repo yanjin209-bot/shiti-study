@@ -1,0 +1,18 @@
+@media(max-width:600px){
+ .hero:before{display:none}
+ .hero{height:auto;min-height:186px;padding-block:18px;background:linear-gradient(115deg,rgba(18,39,65,.84),rgba(27,44,71,.54))}
+ .hero:after{background-position:right -5px center;background-size:162px auto;-webkit-mask-image:radial-gradient(circle 83px at calc(100% - 76px) 50%,#000 52%,transparent 99%);mask-image:radial-gradient(circle 83px at calc(100% - 76px) 50%,#000 52%,transparent 99%)}
+ .hero h2{font-size:22px;line-height:1.35;overflow-wrap:anywhere}
+ .hero .meta{max-width:65%;flex-wrap:wrap;row-gap:4px}
+ .hero .eyebrow{color:#a8e5ff}
+ .hero .primary{padding:9px 15px}
+ .modalBackdrop{padding:10px}
+ .dialog{padding:16px;max-width:100%;width:100%;overflow-x:hidden}
+ .dialog header{margin:-16px -16px 16px;padding:14px 16px}
+ .dialog select{max-width:100%;min-width:0}
+ .dialog .field{min-width:0}
+ .dialog .actions button{white-space:normal}
+ .km-panel .km-search{width:100%}
+ .km-panel .km-search input{width:100%}
+}
+@media(max-width:350px){.hero:after{opacity:.55}.hero .meta{max-width:75%}}

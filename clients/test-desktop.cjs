@@ -1,0 +1,22 @@
+const {_electron}=require('playwright')
+const path=require('path')
+;(async()=>{
+ const app=await _electron.launch({executablePath:path.resolve('build/mac/拾题复习助手.app/Contents/MacOS/Electron'),timeout:23000,env:{...process.env,ELECTRON_RUN_AS_NODE:''}})
+ try{
+ const win=await app.firstWindow({timeout:10000})
+ win.on('pageerror',e=>console.log('ERROR',e.message))
+ win.on('console',m=>{if(m.type()==='error')console.log(m.text().slice(0,180))})
+ await win.waitForSelector('button.primary',{timeout:10000})
+ console.log(await win.title(),await win.evaluate(()=>window.shiti.api('load')).then(x=>[x.rev,!!x.config.configured]))
+ await win.getByRole('button',{name:'思维导图'}).click()
+ await win.locator('.km-leaf').first().waitFor({timeout:3500})
+ console.log('topics',await win.locator('.km-leaf').count())
+ await win.screenshot({path:'build/mac.png'})
+ await win.getByRole('button',{name:'训练总览'}).click()
+ await win.getByRole('button',{name:'导入试卷'}).click()
+ await win.waitForSelector('input[type=file]',{state:'attached',timeout:4000})
+ await win.locator('input[type=file]').first().setInputFiles('build/test.docx')
+ await win.waitForTimeout(800)
+ console.log(await win.locator('textarea').first().inputValue())
+ }finally{await app.close()}
+})().catch(e=>{console.log(e.message.slice(0,900));process.exit(1)})
